@@ -1,1 +1,0 @@
-Where all my ideation and prototyping is
